@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+kaiten_backup.log
+
+# Backups
+backups/
+For_export/
+
+# Профили (зашифрованные данные)
+profiles.encrypted
+profiles_import.encrypted
+.key
+.key_import
+*.key
+*.encrypted
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+*.pyc
+
+# Временные файлы
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
