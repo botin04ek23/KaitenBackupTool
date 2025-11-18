@@ -1,6 +1,10 @@
 # Kaiten Backup & Restore Tool
 
-**Версия:** 1.0.0  
+![Python Version](https://img.shields.io/badge/python-3.7+-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Version](https://img.shields.io/badge/version-1.0.2-blue.svg)
+
+**Версия:** 1.0.2  
 **Дата релиза:** 2025-11-18
 
 ## 📋 Описание
@@ -275,7 +279,7 @@ python check_security.py
 
 ## 📝 Лицензия
 
-Этот проект распространяется "как есть" без каких-либо гарантий.
+Этот проект распространяется под лицензией MIT. Подробнее см. файл [LICENSE](LICENSE).
 
 ## 🤝 Поддержка
 
